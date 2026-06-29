@@ -1,0 +1,3 @@
+Timestamp,Email Snippet,Full Text,Model,Spam Probability,Prediction,Confidence
+2026-06-27 01:53:42,Subject: SECURITY ALERT: Your PayPal account has been suspended! We detected sus...,Subject: SECURITY ALERT: Your PayPal account has been suspended! We detected suspicious activity from an unrecognized IP address. Click here to verify your identity immediately or your funds will be permanently frozen: http://paypal-secure-identity-login.com,Naive Bayes,70.0%,Spam,70.0%
+2026-06-28 23:59:03,"Hi Sarah, are you available for a quick sync today at 2 PM to discuss the new de...","Hi Sarah, are you available for a quick sync today at 2 PM to discuss the new design assets for the client landing page? Let me know if that works.",Naive Bayes,19.5%,Not Spam,80.5%
